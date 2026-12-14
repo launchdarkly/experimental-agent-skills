@@ -21,7 +21,7 @@ overrides:
   protobufjs@>=8.2.0 <8.6.5: 8.6.5
   proxy-addr@>=2.0.0 <2.0.8: 2.0.8
   compression@>=1.0.0 <1.8.2: 1.8.2
-  cross-spawn@>=7.0.0 <7.1.0: 7.1.0
+  cross-spawn@>=7.0.0 <7.1.2: 7.1.2
   '@modelcontextprotocol/sdk@>=1.0.0 <1.32.0': 1.32.0
   socket.io-parser@>=4.0.0 <4.2.7: 4.2.7
   undici@>=7.0.0 <7.30.1: 7.30.1
@@ -1792,8 +1792,8 @@ packages:
   cross-fetch@4.1.0:
     resolution: {integrity: sha512-uKm5PU+MHTootlWEY+mZ4vvXoCn4fLQxT9dSc1sXVMSFkINTJVN8cAQROpwcKm8bJ/c7rgZVIBWzH5T78sNZZw==}
 
-  cross-spawn@7.1.0:
-    resolution: {integrity: sha512-/PHUIV1x/hZLpJN8KmyV2aYkT8pll4RjQ59TmhwkL/9B4HdOtlBQ2pos6iB2cfVRzpGHk3HXlRa8sdVYrPjIYw==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   crypt@0.0.2:
@@ -4676,7 +4676,7 @@ snapshots:
       ajv-formats: 3.0.1(ajv@8.20.0)
       content-type: 1.0.5
       cors: 2.8.6
-      cross-spawn: 7.1.0
+      cross-spawn: 7.1.2
       eventsource: 3.0.7
       eventsource-parser: 3.1.0
       express: 5.2.1
@@ -4837,7 +4837,7 @@ snapshots:
 
   '@opencode-ai/sdk@1.17.3':
     dependencies:
-      cross-spawn: 7.1.0
+      cross-spawn: 7.1.2
     optional: true
 
   '@opentelemetry/api-logs@0.218.0':
@@ -4944,7 +4944,7 @@ snapshots:
 
   '@posthog/core@1.23.1':
     dependencies:
-      cross-spawn: 7.1.0
+      cross-spawn: 7.1.2
 
   '@protobufjs/aspromise@1.1.2':
     optional: true
@@ -5539,7 +5539,7 @@ snapshots:
       - encoding
     optional: true
 
-  cross-spawn@7.1.0:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -5792,7 +5792,7 @@ snapshots:
   execa@9.6.1:
     dependencies:
       '@sindresorhus/merge-streams': 4.0.0
-      cross-spawn: 7.1.0
+      cross-spawn: 7.1.2
       figures: 6.1.0
       get-stream: 9.0.1
       human-signals: 8.0.1
@@ -5942,7 +5942,7 @@ snapshots:
 
   foreground-child@3.3.1:
     dependencies:
-      cross-spawn: 7.1.0
+      cross-spawn: 7.1.2
       signal-exit: 4.1.0
 
   form-data@4.0.6:
