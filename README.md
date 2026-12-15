@@ -56,4 +56,4 @@ Skills in this repository are **experimental** — they may change, be renamed, 
 ## Resources
 
 - [Cursor Agent Skills documentation](https://docs.cursor.com/agent/skills)
-- [LaunchDarkly](https://launchdarkly.com)
+- [LaunchDarkly](https://launchdarkly.com/?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=agent_control&utm_content=experimental_agent_skills_readme)
